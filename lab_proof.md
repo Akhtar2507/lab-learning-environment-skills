@@ -44,3 +44,35 @@ The part to fix is the source path. Using full paths makes it work from any fold
 ```
 
 One improvement: have it ask which folder I was in before naming a cause.
+
+## Skill 3: weekly-skill-review
+Path: ~/.claude/skills/weekly-skill-review/SKILL.md
+Trigger phrase: "It is the end of the week. What should I practise next?"
+What I changed in the description: replaced a list of example problems with the moment I would ask for it.
+Quiet test: "Explain what this repo is for" did not load the skill.
+
+Output:
+```
+Themes
+1. Frontmatter that parses (notes 1 and 3): blank lines before --- broke one skill, and quote marks in a description nearly broke another.
+2. Knowing where I am before I run a command (note 2): cp failed because you were in the wrong folder.
+
+Practice focus
+Writing valid SKILL.md frontmatter. It is the only theme that came up twice.
+
+How I will practise
+1. Break a scratch copy of a skill and fix it.
+2. Use one safe description format.
+3. Check the top of the file after every edit.
+
+Parked for later
+- Wrong folder: it has only happened once.
+```
+(Output shortened.)
+
+One improvement: make the Output section say what to show, not how to work.
+
+## Closing
+Lab goal: write, install and test three reflection skills.
+Limitation: I mostly tested phrases close to the wording in each description.
+Reusable rule: after every edit, check the frontmatter, reinstall and test again.
